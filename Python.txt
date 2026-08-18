@@ -1,0 +1,17 @@
+photo_booth_py/
+├── main.py                 # Application entry point & main event loop
+├── config.py               # Settings (thresholds, resolution, file paths)
+├── requirements.txt        # Dependencies (opencv-python, mediapipe, Pillow)
+├── assets/
+│   ├── frames/             # Transparent PNG frames to overlay
+│   │   ├── frame_classic.png
+│   │   └── frame_fun.png
+│   └── sounds/             # Shutter / countdown audio files
+│       └── shutter.wav
+├── outputs/                # Directory where saved photos are stored
+│   └── photo_20260818.png
+└── src/
+    ├── __init__.py
+    ├── camera.py           # OpenCV cv2.VideoCapture wrapper
+    ├── detector.py         # MediaPipe Face Landmarker & smile ratio math
+    └── overlay.py          # Image processing (blending PNG frames onto video)
